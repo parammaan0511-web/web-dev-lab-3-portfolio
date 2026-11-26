@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+    <header>
+        <div class="logo">My Portfolio</div>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Hi, I am</h1>
+            <h2 class="role">Full Stack Developer</h2>
+            <p>Building modern web applications with MERN stack.</p>
+        </div>
+        <div class="hero-img">
+            <img src="pfp.jpeg" alt="Profile Picture">
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! My name is Param Maan, and I am currently learning web development. This is my portfolio website where I showcase my passion for creating interactive and responsive web pages. I am a student at KR Mangalam University, pursuing a B.Tech degree, and I am deeply interested in technology and coding. I love exploring new skills every day, and I always aim to improve my knowledge in the field of web development.
+        </p>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2>My Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Beginner</p>
+            </div>
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Beginner</p>
+            </div>
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Learning</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>My Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Healthcare Data Analytics Pipeline</h3>
+                <p>Built an end-to-end data pipeline using SQL to process appointment and billing records, and created interactive dashboards in Tableau.</p>
+            </div>
+            <div class="project-card">
+                <h3>JARVIS Voice Assistant</h3>
+                <p>A personal Python-based voice assistant designed to automate everyday desktop tasks and respond to voice commands.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <div class="contact-box">
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" rows="4" placeholder="Write your message" required></textarea>
+
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Param Maan. All rights reserved.</p>
+    </footer>
+
+    <a href="#top" class="top-btn">&#8593; Back to Top</a>
+
+</body>
+</html>

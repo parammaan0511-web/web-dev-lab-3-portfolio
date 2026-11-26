@@ -1,0 +1,314 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #0b4da2;
+    color: white;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.8rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ff7854;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem 5%;
+    min-height: 55vh;
+    animation: fadeIn 1s ease-in;
+}
+
+.hero-text h1 {
+    font-size: 3.5rem;
+    color: #2b2b2b;
+    line-height: 1.2;
+}
+
+.hero-text .role {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    animation: colorChange 4s infinite alternate;
+}
+
+.hero-text p {
+    font-size: 1rem;
+    color: #555;
+}
+
+.hero-img img {
+    width: 18rem;
+    height: 18rem;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #d6e6ff;
+    transition: transform 0.3s ease;
+}
+
+.hero-img img:hover {
+    transform: scale(1.05);
+}
+
+/* Common Section Spacing */
+section {
+    padding: 2.5rem 5%;
+}
+
+section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.2rem;
+    color: #222;
+}
+
+/* About Section */
+.about p {
+    color: #444;
+    font-size: 0.95rem;
+}
+
+/* Skills Section (CSS Grid) */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.skill-card {
+    background-color: #0b4da2;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-0.3rem);
+    background-color: #083a7d;
+}
+
+.skill-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.3rem;
+}
+
+.skill-card p {
+    font-size: 0.85rem;
+}
+
+/* Projects Section (CSS Grid) */
+.projects-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 60%;
+    margin: 0 auto;
+}
+
+.project-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 0.5rem;
+    padding: 3rem 1.5rem;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-0.3rem);
+    box-shadow: 0 0.4rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+.project-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.project-card p {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Contact Section */
+.contact-box {
+    background-color: white;
+    max-width: 28rem;
+    margin: 0 auto;
+    padding: 1.8rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.2rem 0.8rem rgba(0, 0, 0, 0.05);
+}
+
+.contact-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+.contact-box label {
+    font-size: 0.85rem;
+    color: #333;
+}
+
+.contact-box input,
+.contact-box textarea {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #7aa7e0;
+    border-radius: 0.3rem;
+    font-size: 0.9rem;
+}
+
+.contact-box button {
+    margin-top: 0.5rem;
+    padding: 0.7rem;
+    background-color: #0b4da2;
+    color: white;
+    border: none;
+    border-radius: 0.3rem;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact-box button:hover {
+    background-color: #083a7d;
+}
+
+/* Footer */
+footer {
+    background-color: #0b4da2;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    font-size: 0.85rem;
+}
+
+/* Back to Top Button */
+.top-btn {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    background-color: #0b4da2;
+    color: white;
+    text-decoration: none;
+    padding: 0.6rem 1rem;
+    border-radius: 0.3rem;
+    font-size: 0.85rem;
+    transition: background-color 0.3s ease;
+}
+
+.top-btn:hover {
+    background-color: #083a7d;
+}
+
+/* Keyframe Animations */
+@keyframes colorChange {
+    0% {
+        color: #ff6b4a;
+    }
+    50% {
+        color: #0b4da2;
+    }
+    100% {
+        color: #e63946;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(1rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design - Tablet */
+@media (max-width: 900px) {
+    .hero-text h1,
+    .hero-text .role {
+        font-size: 2.5rem;
+    }
+
+    .hero-img img {
+        width: 14rem;
+        height: 14rem;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-grid {
+        max-width: 85%;
+    }
+}
+
+/* Responsive Design - Mobile */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 2rem;
+    }
+
+    .hero-text h1,
+    .hero-text .role {
+        font-size: 2rem;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-grid {
+        max-width: 100%;
+    }
+}
